@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Classical Szpiro Discrimina
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/classical-szpiro-discriminantconductor-conjecture-over-q/#step-pm-086-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/classical-szpiro-discriminantconductor-conjecture-over-q/pm-086-formalize|Formalize Classical Szpiro Discriminant–Conductor Conjecture over Q in Lean 4]]
+
+### Unlocks
+
+- [[programs/classical-szpiro-discriminantconductor-conjecture-over-q/frt_d4fc00fcbbec|Push the frontier: Classical Szpiro Discriminant–Conductor Conjecture over Q]]
 
 <!-- agihome:end -->
 

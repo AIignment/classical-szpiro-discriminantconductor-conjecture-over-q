@@ -6,7 +6,7 @@ title: "Formalize Classical Szpiro Discriminant–Conductor Conjecture over Q in
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/classical-szpiro-discriminantconductor-conjecture-over-q/#step-pm-086-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Classic
 ### Unlocks
 
 - [[programs/classical-szpiro-discriminantconductor-conjecture-over-q/pm-086-frontier|Map barriers, subcases & attack frontier for Classical Szpiro Discriminant–Conductor Conjecture over Q]]
+- [[programs/classical-szpiro-discriminantconductor-conjecture-over-q/frt_d4fc00fcbbec|Push the frontier: Classical Szpiro Discriminant–Conductor Conjecture over Q]]
 
 <!-- agihome:end -->
 
